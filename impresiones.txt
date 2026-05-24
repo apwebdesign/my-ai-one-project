@@ -1,0 +1,19 @@
+INFORMACIÓN GENERAL Y PRECIOS DEL SERVICIO DE IMPRESIÓN
+
+* Formato de impresión: Únicamente en tamaño A4.
+
+1. IMPRESIÓN A4 EN BLANCO Y NEGRO (B&N)
+- De 1 sola hoja (página): $200 por hoja.
+- De 2 a 50 hojas: $150 por hoja.
+- De 51 a 100 hojas: $130 por hoja.
+- De 101 a 200 hojas: $110 por hoja.
+- Más de 201 hojas: $90 por hoja.
+
+2. IMPRESIÓN A4 A COLOR
+- De 1 a 50 hojas: $400 por hoja.
+- De 51 a 100 hojas: $300 por hoja.
+- Más de 101 hojas: $170 por hoja.
+
+3. TIPOS DE PAPEL ESPECIAL (Tamaño A4)
+- Papel Autoadhesivo (Impresión a color o Blanco y Negro): $1400 por hoja.
+- Papel de 150 gramos (Impresión a color o Blanco y Negro): $700 por hoja.
